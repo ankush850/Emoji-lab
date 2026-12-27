@@ -17,6 +17,23 @@ Figma: https://www.figma.com/design/GObaF3aqE6BT2x2CGzyE7I/Untitled?node-id=0-1\
 
 
 
+## Day 12 - Ten Faces, One Family
+
+
+
+- Character name: Miso
+
+- Style rules: Consistent yellow palette, rounded face, uniform facial proportions and top-left lighting.
+
+- Gene Problem emoji: Bittersweet - expressing happiness and sadness together.
+
+- Favourite "use it when..." caption: Use it when joy and sadness mix, because it captures two emotions in one expression.
+
+- What I polished: Consistent emoji sizes, spacing and alignment across all 12 expressions.
+
+
+
+Figma link: https://www.figma.com/design/uJT8OOB5ZjGjdTEIYFM3uM/Untitled?node-id=0-1&t=YBuNUSPIiVgLiVk7-1
 ## Day 13 — Accessory Drawer
 
 
